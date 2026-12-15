@@ -8,6 +8,7 @@ COPY . .
 RUN npm run docs:build
 
 FROM nginx:alpine AS runner
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/docs/.vitepress/dist /usr/share/nginx/html
 
 EXPOSE 80
