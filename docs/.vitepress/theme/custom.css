@@ -1,0 +1,15 @@
+.vp-figure {
+    margin: 16px 0;
+    text-align: center;
+}
+
+.vp-figure img {
+    display: inline-block;
+    max-width: 100%;
+}
+
+.vp-figure figcaption {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--vp-c-text-2);
+}
