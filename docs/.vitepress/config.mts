@@ -18,6 +18,7 @@ export default defineConfig({
                     text: 'Space Machines',
                     items: [
                         { text: '🏠 Read Me', link: '/space-machines' },
+                        { text: '🖼️ Texture Pack', link: '/space-machines/texture-pack' },
                         { text: '🪵 Materials', link: '/space-machines/materials' },
                         { text: '⛓️ Components', link: '/space-machines/components' },
                         { text: '🔨 Tools', link: '/space-machines/tools' },
