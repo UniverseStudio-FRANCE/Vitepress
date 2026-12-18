@@ -35,6 +35,9 @@ export default defineConfig({
             { icon: 'github', link: 'https://github.com/UniverseStudio-FRANCE' }
         ]
     },
+    head: [
+        ['link', { rel: 'icon', href: '/favicon.ico' }]
+    ],
     cleanUrls: true,
     markdown: {
         theme: {
